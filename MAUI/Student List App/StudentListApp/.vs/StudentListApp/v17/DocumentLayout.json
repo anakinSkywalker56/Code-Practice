@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|c:\\users\\anakin\\.anakin\\code\\maui\\student list app\\studentlistapp\\studentlistapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|solutionrelative:studentlistapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|c:\\users\\anakin\\.anakin\\code\\maui\\student list app\\studentlistapp\\studentlistapp\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|solutionrelative:studentlistapp\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|c:\\users\\anakin\\.anakin\\code\\maui\\student list app\\studentlistapp\\studentlistapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|solutionrelative:studentlistapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|c:\\users\\anakin\\.anakin\\code\\maui\\student list app\\studentlistapp\\studentlistapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C47FF61A-F734-48F0-B815-494285F17D4F}|StudentListApp\\StudentListApp.csproj|solutionrelative:studentlistapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "StudentListApp\\Model\\Student.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\Model\\Student.cs",
+              "RelativeToolTip": "StudentListApp\\Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:49:18.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "StudentListApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\AppShell.xaml",
+              "RelativeToolTip": "StudentListApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T07:22:31.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentListApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "StudentListApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:35:18.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "StudentListApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\MAUI\\Student List App\\StudentListApp\\StudentListApp\\MainPage.xaml",
+              "RelativeToolTip": "StudentListApp\\MainPage.xaml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-19T06:29:30.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

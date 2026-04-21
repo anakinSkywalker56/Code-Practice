@@ -1,0 +1,3 @@
+public enum EggEnum{
+   WELLDONE, SUNNYSIDEUP, NOTWELLDONE
+}
