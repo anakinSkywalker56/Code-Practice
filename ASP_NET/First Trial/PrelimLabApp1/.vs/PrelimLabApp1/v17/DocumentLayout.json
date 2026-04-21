@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\prelimlabapp1\\prelimlabapp1\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|solutionrelative:prelimlabapp1\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\prelimlabapp1\\prelimlabapp1\\resultpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|solutionrelative:prelimlabapp1\\resultpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\prelimlabapp1\\prelimlabapp1\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|solutionrelative:prelimlabapp1\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\prelimlabapp1\\prelimlabapp1\\resultpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4F5BA129-1402-4C4D-8C46-059E69FCFC63}|PrelimLabApp1\\PrelimLabApp1.csproj|solutionrelative:prelimlabapp1\\resultpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\MainPage.xaml",
+              "RelativeDocumentMoniker": "PrelimLabApp1\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\MainPage.xaml",
+              "RelativeToolTip": "PrelimLabApp1\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T09:12:27.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\ResultPage.xaml.cs",
+              "RelativeDocumentMoniker": "PrelimLabApp1\\ResultPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\ResultPage.xaml.cs",
+              "RelativeToolTip": "PrelimLabApp1\\ResultPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T09:08:17.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResultPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\ResultPage.xaml",
+              "RelativeDocumentMoniker": "PrelimLabApp1\\ResultPage.xaml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\ResultPage.xaml",
+              "RelativeToolTip": "PrelimLabApp1\\ResultPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-19T09:09:24.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "PrelimLabApp1\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\PrelimLabApp1\\PrelimLabApp1\\MainPage.xaml.cs",
+              "RelativeToolTip": "PrelimLabApp1\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T08:53:32.783Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

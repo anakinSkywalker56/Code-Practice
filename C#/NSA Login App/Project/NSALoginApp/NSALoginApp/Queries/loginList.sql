@@ -1,0 +1,8 @@
+﻿CREATE TABLE loginlist (
+    id INT PRIMARY KEY IDENTITY,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    schoolIDNum INT,
+    cadetName VARCHAR(100) NOT NULL,
+    section VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL 
+);

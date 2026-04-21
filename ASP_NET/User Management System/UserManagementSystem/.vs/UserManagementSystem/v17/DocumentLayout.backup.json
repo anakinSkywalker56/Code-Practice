@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\user management system\\usermanagementsystem\\usermanagementsystem\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|solutionrelative:usermanagementsystem\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\user management system\\usermanagementsystem\\usermanagementsystem\\models\\companydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|solutionrelative:usermanagementsystem\\models\\companydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\user management system\\usermanagementsystem\\usermanagementsystem\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|solutionrelative:usermanagementsystem\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\user management system\\usermanagementsystem\\usermanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|solutionrelative:usermanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\user management system\\usermanagementsystem\\usermanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|solutionrelative:usermanagementsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\user management system\\usermanagementsystem\\usermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1CD84808-18D7-4CCA-8F8E-A03D9C48EDA7}|UserManagementSystem\\UserManagementSystem.csproj|solutionrelative:usermanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "UserManagementSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "UserManagementSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:15:59.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserManagementSystem\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Models\\User.cs",
+              "RelativeToolTip": "UserManagementSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:07:46.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "UserManagementSystem\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "UserManagementSystem\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T03:24:41.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompanyDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Models\\CompanyDBContext.cs",
+              "RelativeDocumentMoniker": "UserManagementSystem\\Models\\CompanyDBContext.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Models\\CompanyDBContext.cs",
+              "RelativeToolTip": "UserManagementSystem\\Models\\CompanyDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:52:31.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "UserManagementSystem\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "UserManagementSystem\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T04:00:11.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "UserManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\User Management System\\UserManagementSystem\\UserManagementSystem\\appsettings.json",
+              "RelativeToolTip": "UserManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T12:52:48.482Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

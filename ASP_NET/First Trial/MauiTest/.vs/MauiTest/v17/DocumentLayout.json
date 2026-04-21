@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\mauitest\\mauitest\\newpage1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|solutionrelative:mauitest\\newpage1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\mauitest\\mauitest\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|solutionrelative:mauitest\\mainpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\mauitest\\mauitest\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|solutionrelative:mauitest\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|c:\\users\\anakin\\.anakin\\code\\asp_net\\first trial\\mauitest\\mauitest\\newpage1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{47C1D959-A64D-4555-B841-E158637E5311}|MauiTest\\MauiTest.csproj|solutionrelative:mauitest\\newpage1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewPage1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\NewPage1.xaml.cs",
+              "RelativeDocumentMoniker": "MauiTest\\NewPage1.xaml.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\NewPage1.xaml.cs",
+              "RelativeToolTip": "MauiTest\\NewPage1.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:38:27.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewPage1.xaml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\NewPage1.xaml",
+              "RelativeDocumentMoniker": "MauiTest\\NewPage1.xaml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\NewPage1.xaml",
+              "RelativeToolTip": "MauiTest\\NewPage1.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-12T08:27:52.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiTest\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiTest\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T07:48:43.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiTest\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\ASP_NET\\First Trial\\MauiTest\\MauiTest\\MainPage.xaml",
+              "RelativeToolTip": "MauiTest\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-12T07:47:46.599Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

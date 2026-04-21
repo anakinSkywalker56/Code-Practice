@@ -1,0 +1,4 @@
+C:\Users\Anakin\.anakin\code\C#\Bags\obj\Debug\net8.0\Bags.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anakin\.anakin\code\C#\Bags\obj\Debug\net8.0\Bags.AssemblyInfoInputs.cache
+C:\Users\Anakin\.anakin\code\C#\Bags\obj\Debug\net8.0\Bags.AssemblyInfo.cs
+C:\Users\Anakin\.anakin\code\C#\Bags\obj\Debug\net8.0\Bags.csproj.CoreCompileInputs.cache

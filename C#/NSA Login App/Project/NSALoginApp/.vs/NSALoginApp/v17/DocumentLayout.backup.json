@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\nsaloginapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\adminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\adminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\nsaloginapp\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\queries\\insertinggg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\queries\\insertinggg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\nsaloginapp\\adminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\adminpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\nsaloginapp\\createeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\createeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|c:\\users\\anakin\\.anakin\\code\\c#\\nsa login app\\project\\nsaloginapp\\nsaloginapp\\queries\\insertinggg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{B8E1D468-5B45-4FCC-BCC8-01277F98AE94}|NSALoginApp\\NSALoginApp.csproj|solutionrelative:nsaloginapp\\queries\\insertinggg.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "insertinggg.sql ",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Queries\\insertinggg.sql",
+              "RelativeDocumentMoniker": "NSALoginApp\\Queries\\insertinggg.sql",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Queries\\insertinggg.sql",
+              "RelativeToolTip": "NSALoginApp\\Queries\\insertinggg.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-26T06:46:19.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Models\\Client.cs",
+              "RelativeToolTip": "NSALoginApp\\Models\\Client.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:08:30.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserList.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\UserList.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\UserList.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\UserList.cs",
+              "RelativeToolTip": "NSALoginApp\\UserList.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:00:52.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\UserList.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\UserList.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\UserList.cs [Design]",
+              "RelativeToolTip": "NSALoginApp\\UserList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T07:00:48.768Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Login.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\Login.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Login.cs",
+              "RelativeToolTip": "NSALoginApp\\Login.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowE0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T06:36:20.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Login.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\Login.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Login.cs [Design]",
+              "RelativeToolTip": "NSALoginApp\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:52:19.084Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminPage.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\AdminPage.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\AdminPage.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\AdminPage.cs",
+              "RelativeToolTip": "NSALoginApp\\AdminPage.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T14:48:17.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "NSALoginApp\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwC8AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T14:47:21.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\AdminPage.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\AdminPage.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\AdminPage.cs [Design]",
+              "RelativeToolTip": "NSALoginApp\\AdminPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-02T14:48:08.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\CreateEditForm.cs",
+              "RelativeDocumentMoniker": "NSALoginApp\\CreateEditForm.cs",
+              "ToolTip": "C:\\Users\\Anakin\\.anakin\\code\\C#\\NSA Login App\\Project\\NSALoginApp\\NSALoginApp\\CreateEditForm.cs",
+              "RelativeToolTip": "NSALoginApp\\CreateEditForm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-08-02T14:47:54.455Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

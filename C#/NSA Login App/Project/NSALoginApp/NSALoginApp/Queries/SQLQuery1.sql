@@ -1,0 +1,3 @@
+﻿SELECT COUNT(*) FROM cadetList
+WHERE username = 'Abad' 
+AND passwordHash = HASHBYTES('SHA2_256', CONVERT(VARBINARY, '25271784'));
